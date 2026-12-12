@@ -1,4 +1,4 @@
-package com.example.mixin;
+package com.github.gabrielamarte1987-dev.minicode.mixin;
 
 import net.minecraft.client.gui.GuiMainMenu;
 import org.spongepowered.asm.mixin.Mixin;
